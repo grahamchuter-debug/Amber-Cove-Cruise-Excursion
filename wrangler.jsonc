@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "amber-cove-cruise-excursion",
+  "compatibility_date": "2026-06-06",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." },
+  "routes": [
+    {
+      "pattern": "ambercovecruiseexcursion.com",
+      "custom_domain": true
+    }
+  ]
+}
